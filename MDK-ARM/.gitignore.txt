@@ -1,0 +1,19 @@
+# Keil build files
+*.o
+*.d
+*.crf
+*.htm
+*.dep
+*.lnp
+*.axf
+*.map
+*.sct
+*.hex
+*.build_log.htm
+Objects/
+Listings/
+DebugConfig/
+*.uvguix.*
+
+# CubeMX backups
+*.bak
